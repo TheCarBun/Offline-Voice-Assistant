@@ -1,0 +1,7 @@
+
+__pycache__/
+transcripts/
+logs.log
+.venv
+test.py
+transcript.md
